@@ -53,4 +53,4 @@ Animation hooks:
 
 ---
 
-© 2026 YUEJIA.DESIGN. All rights reserved. The images, project content and resume are not licensed for reuse.
+The code is free to use and adapt (see [LICENSE](LICENSE)). The images, project content and resume are © 2026 YUEJIA.DESIGN. Please don't reuse them without permission.
