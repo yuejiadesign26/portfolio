@@ -365,6 +365,8 @@ a.work-row:focus-visible { outline-offset: -3px; }
 .abs.cx { transform: translateX(-50%); text-align: center; }
 .abs.cy { transform: translateY(-50%); }
 .abs.rx { transform: translateX(-100%); text-align: right; }
+/* Fixed-height text box with its content centered vertically (Figma "align middle") */
+.abs.vc { display: flex; flex-direction: column; justify-content: center; }
 .cover > img { width: 100%; height: 100%; object-fit: cover; }
 /* Cropped image: wrapper clips, the img is positioned with Figma's crop percentages */
 .crop { overflow: hidden; }
