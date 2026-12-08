@@ -266,7 +266,8 @@ b, strong { font-weight: 700; }
   list-style: none;
   padding: 0;
   display: grid;
-  grid-template-rows: repeat(5, 1fr);
+  grid-template-rows: repeat(5, 72px);
+  align-content: end; /* rows sit at the bottom of the column */
   min-width: 0;
 }
 .work-row {
@@ -427,6 +428,7 @@ a.work-row:focus-visible { outline-offset: -3px; }
   .works { height: auto; }
   .works__body { grid-template-columns: 1fr; padding: 24px 0; }
   .works__hero { display: none; }
+  .works__list { grid-template-rows: none; align-content: start; }
   .work-row { padding: 20px 0; }
   .work-row__line { flex-direction: column; align-items: flex-start; white-space: normal; padding-left: 0; transform: none !important; }
   .work-row__title { white-space: normal; font-size: 30px; }
